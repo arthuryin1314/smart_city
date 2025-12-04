@@ -1,0 +1,19 @@
+*,*::after,*::before{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#map{
+  height: 100vh;
+  width: 100vw;
+}
+
+/* 修正 mapbox scale 控件位置到左下角 */
+.mapboxgl-ctrl-bottom-left {
+  bottom: 10px;
+  left: 10px;
+}
+
+.mapboxgl-ctrl-bottom-left .mapboxgl-ctrl {
+  margin: 0 0 10px 10px;
+}
